@@ -130,7 +130,7 @@ W000797,Debbie Wasserman Schultz,house,FL,25,,2027-01-03,Democrat,H4FL20023,cong
 D000600,Mario Diaz-Balart,house,FL,26,,2027-01-03,Republican,H2FL25018,congress_legislators
 S000168,Maria Elvira Salazar,house,FL,27,,2027-01-03,Republican,H8FL27185,congress_legislators
 G000593,Carlos A. Gimenez,house,FL,28,,2027-01-03,Republican,H0FL26036,congress_legislators
-M001244,Ashley Moody,senate,FL,,3,2026-11-03,Republican,S6FL00640,congress_legislators
+M001244,Ashley Moody,senate,FL,,3,2029-01-03,Republican,S6FL00640,congress_legislators
 S001217,Rick Scott,senate,FL,,1,2031-01-03,Republican,S8FL00273,congress_legislators
 C001103,"Earl L. ""Buddy"" Carter",house,GA,1,,2027-01-03,Republican,H4GA01039;S6GA00374,congress_legislators
 B000490,"Sanford D. Bishop, Jr.",house,GA,2,,2027-01-03,Democrat,H2GA02031,congress_legislators
@@ -381,14 +381,14 @@ S001223,Emilia Strong Sykes,house,OH,13,,2027-01-03,Democrat,H2OH13264,congress_
 J000295,David P. Joyce,house,OH,14,,2027-01-03,Republican,H2OH14064,congress_legislators
 C001126,Mike Carey,house,OH,15,,2027-01-03,Republican,H2OH15228,congress_legislators
 M001242,Bernie Moreno,senate,OH,,1,2031-01-03,Republican,S4OH00192,congress_legislators
-H001104,Jon Husted,senate,OH,,3,2026-11-03,Republican,S6OH00304,congress_legislators
-H001082,Kevin Hern,house,OK,1,,2027-01-03,Republican,H8OK01157;S6OK04247,congress_legislators
+H001104,Jon Husted,senate,OH,,3,2026-12-15,Republican,S6OH00304,congress_legislators
+T000493,Kevin Hern,house,OK,1,,2027-01-03,Republican,H6OK01235,congress_legislators
 B001317,Josh Brecheen,house,OK,2,,2027-01-03,Republican,H2OK02315,congress_legislators
 L000491,Frank D. Lucas,house,OK,3,,2027-01-03,Republican,H4OK06056,congress_legislators
 C001053,Tom Cole,house,OK,4,,2027-01-03,Republican,H2OK04055,congress_legislators
 B000740,Stephanie I. Bice,house,OK,5,,2027-01-03,Republican,H0OK05205,congress_legislators
-A000383,Alan Armstrong,senate,OK,,2,2027-01-03,Republican,,congress_legislators
 L000575,James Lankford,senate,OK,,3,2029-01-03,Republican,H0OK05114;S4OK00232,congress_legislators
+H001082,Kevin Hern,senate,OK,,2,2027-01-03,Republican,H8OK01157;S6OK04247,congress_legislators
 B001278,Suzanne Bonamici,house,OR,1,,2027-01-03,Democrat,H2OR01133,congress_legislators
 B000668,Cliff Bentz,house,OR,2,,2027-01-03,Republican,H0OR02127,congress_legislators
 D000635,Maxine Dexter,house,OR,3,,2027-01-03,Democrat,H4OR03192,congress_legislators
